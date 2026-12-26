@@ -14,12 +14,11 @@ main{width:min(100%,520px);min-height:100svh;margin:auto;padding:24px 28px 28px;
 header{position:relative;display:flex;justify-content:flex-end;height:52px}.logo{width:53px;height:48px;object-fit:contain}
 .hero{text-align:center;margin:13px 0 40px}.hero h1{font-size:clamp(32px,7.6vw,40px);line-height:1.22;font-weight:400;letter-spacing:-.02em;margin:0}.hero .with{font-size:27px;color:var(--gold);margin:10px 0 13px}.hero .tagline{font-size:20px;color:var(--muted);margin:0}
 .page{display:flex;flex-direction:column;flex:1;gap:22px}.page[hidden]{display:none}h2{font-weight:400;font-size:32px;margin:0;line-height:1.2}label,.label{display:block;font-size:22px;margin-bottom:8px}.field input{padding:10px 14px;width:100%;font-size:24px;min-height:51px;outline:0}.field input:focus{border-color:var(--gold)}
-.pen-options,.ink-options{display:grid;gap:10px}.pen-options{grid-template-columns:repeat(3,minmax(0,1fr))}.pen-option{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:8px;min-height:125px;font-size:19px}.pen-option img{width:100%;max-width:104px;aspect-ratio:1;object-fit:contain}.ink-options{grid-template-columns:repeat(3,minmax(0,1fr)) 42px;gap:8px}.ink-option{display:flex;align-items:center;justify-content:center;gap:6px;font-size:17px;min-height:44px;padding:7px 4px;white-space:nowrap}.swatch{width:16px;height:16px;border-radius:50%;display:inline-block;background:var(--swatch);flex-shrink:0}.selected,[aria-pressed="true"]{background:var(--select);border-color:var(--gold);box-shadow:inset 0 0 0 .6px var(--gold)}
+.pen-options,.ink-options{display:grid;gap:10px}.pen-options{grid-template-columns:repeat(3,minmax(0,1fr))}.pen-option{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:8px;min-height:125px;font-size:17px;line-height:1.3;word-break:keep-all}.pen-option img{width:100%;max-width:104px;aspect-ratio:1;object-fit:contain}.ink-options{grid-template-columns:repeat(3,minmax(0,1fr)) 42px;gap:8px}.ink-option{display:flex;align-items:center;justify-content:center;gap:6px;font-size:17px;min-height:44px;padding:7px 4px;white-space:nowrap}.swatch{width:16px;height:16px;border-radius:50%;display:inline-block;background:var(--swatch);flex-shrink:0}.selected,[aria-pressed="true"]{background:var(--select);border-color:var(--gold);box-shadow:inset 0 0 0 .6px var(--gold)}
 .color-add{position:relative;min-height:44px;display:flex;align-items:center;justify-content:center;color:var(--gold);font:32px/1 sans-serif;background:var(--white);border:1px solid var(--line);border-radius:6px;overflow:hidden}.color-add input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
 .actions{display:flex;gap:10px;margin-top:auto;padding-top:24px;flex-wrap:wrap}.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 16px;border:1px solid var(--line);background:var(--paper);border-radius:6px;text-align:center;text-decoration:none;font-size:23px;flex:1}.btn.primary{background:var(--ink);border-color:var(--ink);color:var(--white)}.btn.outline{border-color:var(--gold)}.btn.engrave{background:#b2985b;border-color:#b2985b;color:#282723}.btn.engrave:hover{background:#a58b50;border-color:#a58b50}.btn.secondary{flex:0 0 26%}.btn:hover:not(:disabled){border-color:var(--gold)}.btn.primary:hover:not(:disabled){background:var(--gold)}.btn svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;fill:none}
-.summary{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 14px;background:#efebe2;border:1px solid var(--line);border-radius:6px}.summary img{width:45px;height:45px;object-fit:contain}.summary span{display:flex;align-items:center;gap:8px;font-size:20px}.candidates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.candidate{position:relative;display:flex;align-items:center;justify-content:center;min-height:113px;overflow:hidden;padding:12px 5px;aspect-ratio:1.5}.candidate .mark{position:absolute;top:8px;right:8px;width:16px;height:16px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}.candidate[aria-pressed=true] .mark{background:var(--gold);border-color:var(--gold)}.candidate[aria-pressed=true] .mark:after{content:"";width:8px;height:4px;border-left:1.5px solid white;border-bottom:1.5px solid white;transform:rotate(-45deg) translate(0,-1px)}.candidate canvas{width:100%;height:auto}
+.summary{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 14px;background:#efebe2;border:1px solid var(--line);border-radius:6px}.summary img{width:45px;height:45px;object-fit:contain}.summary span{display:flex;align-items:center;gap:8px;font-size:20px}#chosenPenName{font-size:18px;line-height:1.3;word-break:keep-all}#chosenColorName{white-space:nowrap}.candidates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.candidate{width:100%;position:relative;display:flex;align-items:center;justify-content:center;min-height:113px;overflow:hidden;padding:12px 5px;aspect-ratio:1.5}.candidate .mark{position:absolute;top:8px;right:8px;width:16px;height:16px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}.candidate[aria-pressed=true] .mark{background:var(--gold);border-color:var(--gold)}.candidate[aria-pressed=true] .mark:after{content:"";width:8px;height:4px;border-left:1.5px solid white;border-bottom:1.5px solid white;transform:rotate(-45deg) translate(0,-1px)}.candidate canvas{width:100%;height:auto}
 .result-title{text-align:center;margin-top:10px}.signature-card{display:flex;justify-content:center;align-items:center;min-height:235px;aspect-ratio:1.28;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}.signature-card canvas{display:block;width:100%;height:auto}.save-actions{display:grid;gap:10px;margin-top:auto;padding-top:28px}.font-download{font-size:19px;min-height:47px;color:var(--gold);border-color:transparent;text-decoration:underline;text-underline-offset:4px}.message{font-size:15px;color:var(--muted);text-align:center;min-height:0;margin:0}.message:empty{display:none}
-dialog{width:min(calc(100% - 40px),440px);max-height:90svh;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:24px;background:var(--paper);color:var(--ink);margin:auto}dialog::backdrop{background:#25231f80}.engraving-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.close-dialog{width:38px;height:38px;font:24px/1 sans-serif}.engraving-pen{display:flex;align-items:center;justify-content:center;gap:14px;margin:15px 0}.engraving-pen img{width:86px;height:86px;object-fit:contain}.engraving-art{background:white;border:1px solid var(--line);border-radius:6px;margin:16px 0}.engraving-art canvas{width:100%;height:auto;display:block}.engraving-note{color:var(--muted);font-size:17px;text-align:center;margin:0 0 18px}.engraving-download{width:100%}
 @media(max-width:380px){main{padding:20px 18px 22px}.hero{margin-bottom:30px}.page{gap:17px}.ink-options{gap:5px}.ink-option{font-size:15px}.pen-option{min-height:105px}.candidate{min-height:100px}}@media(min-width:700px){main{padding-top:36px;padding-bottom:40px}.hero{margin-bottom:44px}.page{gap:24px}}
 </style>
 </head>
@@ -30,9 +29,9 @@ dialog{width:min(calc(100% - 40px),440px);max-height:90svh;overflow:auto;border:
 <div class="field"><label for="ko">한글 이름</label><input id="ko" type="text" maxlength="25" placeholder="김서연" autocomplete="off"></div>
 <div class="field"><label for="en">영문 이름</label><input id="en" type="text" maxlength="40" placeholder="Seoyeon Kim" autocomplete="off"></div>
 <div><div class="label">펜 선택</div><div class="pen-options" role="group" aria-label="펜 선택">
-<button class="pen-option" data-pen="fountain" aria-pressed="true"><img src="assets/fountain.svg" alt="">만년필</button>
-<button class="pen-option" data-pen="roller" aria-pressed="false"><img src="assets/roller.svg" alt="">수성펜</button>
-<button class="pen-option" data-pen="ball" aria-pressed="false"><img src="assets/ball.svg" alt="">볼펜</button>
+<button class="pen-option" data-pen="fountain" aria-pressed="true"><img src="assets/fountain.svg" alt=""><span>벡터 XL 락카 그레이 만년필</span></button>
+<button class="pen-option" data-pen="roller" aria-pressed="false"><img src="assets/roller.svg" alt=""><span>벡터 XL 메탈릭 블랙 수성펜</span></button>
+<button class="pen-option" data-pen="ball" aria-pressed="false"><img src="assets/ball.svg" alt=""><span>메리디안 크롬 GT 볼펜</span></button>
 </div></div>
 <div><div class="label">잉크 색상</div><div class="ink-options" role="group" aria-label="잉크 색상">
 <button class="ink-option" data-color="#252525" aria-pressed="true"><i class="swatch" style="--swatch:#252525"></i>블랙</button>
@@ -44,7 +43,7 @@ dialog{width:min(calc(100% - 40px),440px);max-height:90svh;overflow:auto;border:
 </section>
 <section id="page2" class="page" hidden>
 <h2>서명 후보</h2>
-<div class="summary"><span><img id="chosenPen" alt="" src="assets/fountain.svg"><span id="chosenPenName">만년필</span></span><span><i id="chosenSwatch" class="swatch"></i><span id="chosenColorName">블랙</span></span></div>
+<div class="summary"><span><img id="chosenPen" alt="" src="assets/fountain.svg"><span id="chosenPenName">벡터 XL 락카 그레이 만년필</span></span><span><i id="chosenSwatch" class="swatch"></i><span id="chosenColorName">블랙</span></span></div>
 <div id="candidates" class="candidates" role="group" aria-label="서명 후보"></div>
 <div class="actions"><button id="back" class="btn secondary">이전</button><button id="make" class="btn primary">서명 만들기</button></div>
 </section>
@@ -52,7 +51,7 @@ dialog{width:min(calc(100% - 40px),440px);max-height:90svh;overflow:auto;border:
 <h2 class="result-title">나의 서명</h2>
 <div class="signature-card"><canvas id="result" width="1600" height="1000" role="img" aria-label="나의 서명"></canvas></div>
 <div class="save-actions">
-<button class="btn engrave" id="engrave">Parker 펜에 서명 각인</button>
+<a class="btn engrave" id="engrave" href="https://www.parker.co.kr/" target="_blank" rel="noopener">Parker 펜에 서명 각인</a>
 <button class="btn primary" id="save"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>이미지 저장</button>
 <button class="btn outline" id="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17V3m-5 5 5-5 5 5M7 10H4v11h16V10h-3"/></svg>SNS 공유</button>
 <a href="assets/parker.ttf" download="PARKER 파카체 Regular.ttf" class="btn font-download">파카체 다운로드</a>
@@ -60,18 +59,10 @@ dialog{width:min(calc(100% - 40px),440px);max-height:90svh;overflow:auto;border:
 <p class="message" id="message" aria-live="polite"></p>
 </div></section>
 </main>
-<dialog id="engravingDialog" aria-labelledby="engravingTitle">
-<div class="engraving-head"><h2 id="engravingTitle">각인용 서명</h2><button id="closeEngraving" class="close-dialog" aria-label="닫기">×</button></div>
-<div class="engraving-pen"><img id="engravingPen" src="assets/fountain.svg" alt=""><span id="engravingPenName"></span></div>
-<div class="engraving-art"><canvas id="engravingCanvas" width="1600" height="1000" role="img" aria-label="각인용 서명"></canvas></div>
-<p class="engraving-note">각인용 투명 이미지<br>실제 각인 주문은 연결되지 않았습니다.</p>
-<button id="downloadEngraving" class="btn primary engraving-download">각인용 이미지 저장</button>
-<p class="message" id="engravingMessage" aria-live="polite"></p>
-</dialog>
 <script>
 const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
 const ko=$('#ko'),en=$('#en'),rec=$('#recommend'),custom=$('#custom');
-const names={fountain:'만년필',roller:'수성펜',ball:'볼펜'},colors={'#252525':'블랙','#273b50':'네이비','#74503b':'브라운'};
+const names={fountain:'벡터 XL 락카 그레이 만년필',roller:'벡터 XL 메탈릭 블랙 수성펜',ball:'메리디안 크롬 GT 볼펜'},colors={'#252525':'블랙','#273b50':'네이비','#74503b':'브라운'};
 let pen='fountain',ink='#252525',variants=[],selected=0,ready=false;
 function show(n){[1,2,3].forEach(i=>$('#page'+i).hidden=i!==n);window.scrollTo({top:0,behavior:'instant'});}
 function enabled(){rec.disabled=!ready||!(ko.value.trim()||en.value.trim())}
@@ -114,9 +105,5 @@ async function pngBlob(){return new Promise((resolve,reject)=>$('#result').toBlo
 function download(blob,name=fileName()){const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000)}
 $('#save').addEventListener('click',async()=>{try{download(await pngBlob());$('#message').textContent=''}catch{$('#message').textContent='이미지를 저장하지 못했습니다.'}});
 $('#share').addEventListener('click',async()=>{try{const blob=await pngBlob(),file=new File([blob],fileName(),{type:'image/png'});if(navigator.share&&navigator.canShare?.({files:[file]})){await navigator.share({files:[file],title:'나만의 서명 만들기 with Parker'})}else{download(blob);$('#message').textContent='이미지를 저장한 뒤 SNS에서 공유하세요.'}}catch(e){if(e.name!=='AbortError')$('#message').textContent='이미지 저장 후 공유해 주세요.'}});
-const engravingDialog=$('#engravingDialog');
-$('#engrave').addEventListener('click',()=>{if(!variants[selected])return;$('#engravingPen').src='assets/'+pen+'.svg';$('#engravingPenName').textContent=names[pen];draw($('#engravingCanvas'),variants[selected],false,'#252525');$('#engravingMessage').textContent='';engravingDialog.showModal()});
-$('#closeEngraving').addEventListener('click',()=>engravingDialog.close());
-$('#downloadEngraving').addEventListener('click',async()=>{try{const blob=await new Promise((resolve,reject)=>$('#engravingCanvas').toBlob(b=>b?resolve(b):reject(new Error('PNG')),'image/png'));download(blob,fileName().replace(/\.png$/,'-engraving.png'));$('#engravingMessage').textContent=''}catch{$('#engravingMessage').textContent='이미지를 저장하지 못했습니다.'}});
 document.fonts.load('48px Parker','파카체 Parker').then(f=>{ready=!!f.length;enabled()}).catch(()=>{ready=false});
 </script></body></html>

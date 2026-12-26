@@ -6,4 +6,4 @@ GitHub Pages 배포: 저장소 Settings → Pages → Build and deployment → D
 
 폰트 라이선스: assets/OFL.txt.
 
-각인 버튼은 선택한 펜 및 서명을 확인하고 검은색 투명 PNG 파일을 저장하는 기능입니다. 실제 각인 주문·결제는 연동되지 않았습니다.
+각인 버튼을 누르면 파카 공식 홈페이지(https://www.parker.co.kr/)가 새 탭으로 열립니다.
